@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - RStyle</title>
+    <link rel="stylesheet" href="RStyleCarrinho.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-content">
+            <h1 class="logo">RStyle</h1>
+            <nav class="nav-links">
+    <input type="text" placeholder="BUSCAR" class="search-input">
+    <a href="RStyleSobre.HTML">Sobre</a>
+    <a href="RStyleCarrinho.HTML">Carrinho</a>
+    <a href="RStyleAtendimento.HTML">Atendimento</a>
+    <a href="RStyle.HTML">Inicio</a>
+</nav>
+
+            </nav>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <h2 class="page-title">Carrinho</h2>
+            
+            <div class="content-wrapper">
+                <div class="left-column">
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://i.pinimg.com/736x/38/89/67/38896737a4a34219583f3ed731ddad6d.jpg" alt="Conjunto de joias">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-name">Conjunto de joias</h3>
+                            <p class="item-price">R$ 199,90</p>
+                            <div class="quantity-controls">
+                                <button class="qty-btn minus" type="button">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus" type="button">+</button>
+                            </div>
+                        </div>
+                        <button class="delete-btn" type="button">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="https://via.placeholder.com/100x100?text=Colar" alt="Colar de pérolas">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-name">Colar de pérolas</h3>
+                            <p class="item-price">R$ 199,90</p>
+                            <div class="quantity-controls">
+                                <button class="qty-btn minus" type="button">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus" type="button">+</button>
+                            </div>
+                        </div>
+                        <button class="delete-btn" type="button">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="right-column">
+                    <div class="order-summary">
+                        <h3 class="summary-title">Resumo do Pedido</h3>
+                        
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal</span>
+                            <span class="summary-value">R$ 399,80</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span class="summary-label">Frete</span>
+                            <span class="summary-value free">Grátis</span>
+                        </div>
+                        
+                        <div class="summary-divider"></div>
+                        
+                        <div class="summary-row total-row">
+                            <span class="summary-label">Total</span>
+                            <span class="summary-value">R$ 399,80</span>
+                        </div>
+                        
+                        <button type="button" class="checkout-btn">Finalizar Compra</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+

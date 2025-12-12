@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento - RStyle</title>
+    <link rel="stylesheet" href="RStyleAtendimento.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-content">
+            <h1 class="logo">RStyle</h1>
+            <nav class="nav-links">
+    <input type="text" placeholder="BUSCAR" class="search-input">
+    <a href="RStyleSobre.HTML">Sobre</a>
+    <a href="RStyleCarrinho.HTML">Carrinho</a>
+    <a href="RStyleAtendimento.HTML">Atendimento</a>
+    <a href="RStyle.HTML">Inicio</a>
+</nav>
+
+            </nav>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <h2 class="page-title">Atendimento</h2>
+            <p class="intro-text">Estamos aqui para ajudar! Entre em contato conosco através dos canais abaixo ou preencha o formulário.</p>
+            
+            <div class="content-wrapper">
+                <div class="left-column">
+                    <div class="contact-item">
+                        <div class="contact-header">
+                            <i class="fas fa-phone"></i>
+                            <h3>WhatsApp</h3>
+                        </div>
+                        <p class="contact-info">(11) 99999-9999</p>
+                        <p class="contact-detail">Seg à Sex, 9h às 18h</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-header">
+                            <i class="fas fa-envelope"></i>
+                            <h3>E-mail</h3>
+                        </div>
+                        <p class="contact-info">contato@rstyle.com</p>
+                        <p class="contact-detail">Respondemos em até 24h</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Endereço</h3>
+                        </div>
+                        <p class="contact-info">R. Exemplo da Loja, 123</p>
+                        <p class="contact-info">Bairro Central - São Paulo, SP</p>
+                        <p class="contact-detail">CEP 00000-000</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-header">
+                            <i class="fas fa-comments"></i>
+                            <h3>Redes Sociais</h3>
+                        </div>
+                        <p class="contact-info">Instagram</p>
+                        <p class="contact-info">Facebook</p>
+                    </div>
+                </div>
+                <div class="right-column">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="email">Seu E-mail</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <input type="text" id="assunto" name="assunto">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Sua mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

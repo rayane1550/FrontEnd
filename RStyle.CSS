@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Grenze", serif;
+    font-size: 16px;
+    color: #000;
+    background: #fff;
+}
+
+
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #000;
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.navbar-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2.1rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.search-input {
+    padding: 5px 10px;
+    border: 1px solid #040404;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    width: 150px;
+}
+.slider-banner {
+    position: relative;
+    width: 100%;
+    margin-top: 80px;
+    overflow: hidden;
+}
+
+.slider-banner input {
+    display: none;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    transition: 0.6s ease;
+}
+
+.slide {
+    width: 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 600px;     
+    object-fit: cover;  
+}
+
+/* SETAS */
+.nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 2;
+    user-select: none;
+}
+
+.left { left: 20px; }
+.right { right: 20px; }
+#slide1:checked ~ .slides { margin-left: 0; }
+#slide2:checked ~ .slides { margin-left: -100%; }
+#slide3:checked ~ .slides { margin-left: -200%; }
+
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 400;
+    margin: 50px 0 30px;
+    color: #000;
+}
+
+
+.product-grid {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: transparent;
+    text-align: left;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;     
+    object-fit: cover;   
+    margin-bottom: 10px;
+}
+
+.product-name {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #000;
+    font-size: 0.9rem;
+}
+
+.price-new {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #000;
+}
+
+
+
+
+@media (max-width: 1200px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .slide img {
+        height: 350px;
+    }
+
+    .nav {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .slide img {
+        height: 280px;
+    }
+
+    .nav {
+        font-size: 30px;
+        padding: 8px;
+    }
+}
+
+
+footer {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 60px 20px;
+    font-size: 14px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #ccc;
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.banner-promocional {
+    width: 100%; 
+    font-family: Arial, sans-serif; 
+}
+
+
+.faixa-conteudo-preta {
+    background-color: #000000; 
+    color: #FFFFFF; 
+    width: 100%;
+    padding: 15px 0; 
+}
+
+
+.texto-centralizado {
+    text-align: center; 
+    margin: 0; 
+    font-size: 16px; 
+    text-transform: lowercase; 
+}
