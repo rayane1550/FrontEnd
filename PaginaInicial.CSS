@@ -1,0 +1,40 @@
+
+*{
+    margin: 0; /* Removendo margens padrão */
+    padding: 0; /* Removendo padding padrão */
+}
+.container-pai {
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;    /* Centraliza verticalmente (opcional) */
+}
+
+.container-pai img{
+    width: 800px; /* Definindo uma largura fixa para a imagem */
+}
+
+body {
+  font-family: Arial, sans-serif; /* Definindo uma fonte padrão */
+  background-color: #f0f0f0; /* Cor de fundo clara */
+}
+
+h1 {
+  color: #6900af; /* Cor do texto */
+  text-align: center; /* Centraliza o texto */
+  margin-top: 20px; /* Espaçamento superior */
+}
+h2 {
+    color: #6900af;
+    text-align: center;
+    margin-top: 10px;
+}
+p {
+    color: #333333;
+    text-align: center;
+    margin: 20px;
+}
+.Hobis {
+     max-width: 500px; /* tamanho da imagem */
+    margin: 0 auto;
+    padding: 10px;
+}
