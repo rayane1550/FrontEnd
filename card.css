@@ -1,0 +1,13 @@
+
+ .card {
+   width: 200px;
+   padding: 10px;
+   border: 1px solid #060896;
+   text-align: center;
+    margin: 10px;
+ }
+img {
+  width: 20%;  /* isso é para deixar a imagem menor, você pode ajustar conforme necessário */
+  height: auto;
+  text-align: center;
+}
